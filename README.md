@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @angelroybernal
 - 👀 I’m interested in DevOps and Cybersecurity.
-- 🌱 I’m proficient on Python, Powershell and Shell Scripting.
+- 🌱 I’m proficient on Linux and Application Security.
 - 💞️ I’m looking to collaborate on anything Open Source related.
 - 📫 Contact me at angelroybernal@protonmail.com.
 
