@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @angelroybernal
 - 👀 I’m interested in DevOps and Cybersecurity.
-- 🌱 I’m proficient on Linux and Application Security.
 - 💞️ I’m looking to collaborate on anything Open Source related.
-- 📫 Contact me at angelroybernal@protonmail.com.
+- 📫 Contact me at angelroybernal@protonmail.com or follow my delusions at https://hackerdefindesemana.blogspot.com/
 
 <!---
 angelroybernal/angelroybernal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
